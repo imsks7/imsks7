@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Sudip 👋
 
-<!--
-**imsks7/imsks7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Autonomous Vehicle Engineering student at University of Naples Federico II.
 
-Here are some ideas to get you started:
+## 🔧 Focus Areas
+- Sensor Fusion (Kalman Filter)
+- Control Systems (MPC, ACC)
+- Autonomous Driving Simulation
+- Machine Learning for perception
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- Sensor Fusion for Navigation
+- Model Predictive Control (MPC)
+- Automated Driving Testing & Validation
+- Traffic Sign Recognition
+
+## 📫 Contact
+- Email: sk.sarker14@gmail.com
+- LinkedIn: linkedin.com/in/sudip-kishan-sarker-0b8404200
+
+## 🎯 Currently
+Open to traineeships in automotive, robotics, and AI.
